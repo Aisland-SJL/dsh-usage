@@ -4,6 +4,8 @@
 
 [![README-English](https://img.shields.io/badge/README-English-1F6FEB?style=flat-square)](README.md)
 [![License](https://img.shields.io/badge/license-MIT-2da44e?style=flat-square)](LICENSE)
+[![已收录 dsh.so 插件市场](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95-dsh.so%20%E6%8F%92%E4%BB%B6%E5%B8%82%E5%9C%BA-0E7490?style=flat-square)](https://www.dsh.so/zh/artifact/dsh-usage)
+[![dsh.so 安全扫描](https://www.dsh.so/badge/dsh-usage.svg)](https://www.dsh.so/zh/artifact/dsh-usage)
 
 ## ✨ 功能速览
 

@@ -4,6 +4,8 @@ A **persistent floating dock**, a **fully customizable balance / token-usage pan
 
 [![README-中文](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-crimson?style=flat-square)](README.zh-CN.md)
 [![License](https://img.shields.io/badge/license-MIT-2da44e?style=flat-square)](LICENSE)
+[![Listed on dsh.so](https://img.shields.io/badge/listed_on-dsh.so-0E7490?style=flat-square)](https://www.dsh.so/artifact/dsh-usage)
+[![dsh.so security](https://www.dsh.so/badge/dsh-usage.svg)](https://www.dsh.so/artifact/dsh-usage)
 
 ## ✨ Feature tour
 
